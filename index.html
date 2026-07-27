@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad — CoParental</title>
+<meta name="description" content="Política de privacidad de CoParental, aplicación chilena para respaldar gastos extraordinarios de menores. Toda la información se guarda en el dispositivo del usuario.">
+<style>
+  :root{
+    --bg:#f6f7f9; --surface:#ffffff; --ink:#1b2430; --muted:#5c6a7a;
+    --line:#dfe4ea; --accent:#1f5f8b; --accent-soft:#eaf2f8;
+    --ok:#1d7a4f; --ok-soft:#e8f5ee; --warn:#8a5a00; --warn-soft:#fdf3e0;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#12161c; --surface:#1a2029; --ink:#e6ebf2; --muted:#9aa8b8;
+      --line:#2a323d; --accent:#7ab6e0; --accent-soft:#1c2a36;
+      --ok:#6cc99a; --ok-soft:#16281f; --warn:#e0b062; --warn-soft:#2a2115;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px 80px}
+  header{
+    background:var(--surface); border-bottom:1px solid var(--line);
+    padding:48px 20px 40px; margin-bottom:40px;
+  }
+  header .inner{max-width:780px;margin:0 auto}
+  .eyebrow{
+    display:inline-block; font-size:12px; font-weight:700; letter-spacing:.09em;
+    text-transform:uppercase; color:var(--accent); background:var(--accent-soft);
+    padding:5px 11px; border-radius:99px; margin-bottom:16px;
+  }
+  h1{font-size:clamp(28px,5vw,38px); line-height:1.2; margin:0 0 12px; letter-spacing:-.02em}
+  .sub{color:var(--muted); margin:0; font-size:15px}
+  h2{
+    font-size:21px; line-height:1.3; margin:44px 0 14px;
+    padding-top:24px; border-top:1px solid var(--line); letter-spacing:-.01em;
+  }
+  h2:first-of-type{border-top:0;padding-top:0}
+  h3{font-size:16px;margin:26px 0 8px;color:var(--ink)}
+  p,li{color:var(--ink)}
+  a{color:var(--accent)}
+  .lead{
+    background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--accent);
+    border-radius:10px; padding:20px 22px; margin:0 0 8px; font-size:17px;
+  }
+  .lead strong{color:var(--accent)}
+  table{
+    width:100%; border-collapse:collapse; margin:18px 0; font-size:15px;
+    background:var(--surface); border:1px solid var(--line); border-radius:10px; overflow:hidden;
+  }
+  th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+  th{background:var(--accent-soft); font-weight:600; font-size:13px; letter-spacing:.02em}
+  tr:last-child td{border-bottom:0}
+  .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  ul{padding-left:22px}
+  li{margin:7px 0}
+  .nolist{list-style:none;padding-left:0}
+  .nolist li{
+    padding:9px 14px; margin:7px 0; background:var(--surface);
+    border:1px solid var(--line); border-radius:8px;
+  }
+  .note{
+    background:var(--ok-soft); border:1px solid color-mix(in srgb,var(--ok) 30%,transparent);
+    border-radius:10px; padding:16px 18px; margin:20px 0;
+  }
+  .caution{
+    background:var(--warn-soft); border:1px solid color-mix(in srgb,var(--warn) 32%,transparent);
+    border-radius:10px; padding:16px 18px; margin:20px 0;
+  }
+  .note p:first-child,.caution p:first-child{margin-top:0}
+  .note p:last-child,.caution p:last-child{margin-bottom:0}
+  footer{
+    margin-top:56px; padding-top:24px; border-top:1px solid var(--line);
+    color:var(--muted); font-size:14px;
+  }
+  code{
+    background:var(--accent-soft); padding:2px 6px; border-radius:4px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.9em;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <span class="eyebrow">CoParental</span>
+    <h1>Política de Privacidad</h1>
+    <p class="sub">
+      Última actualización: 27 de julio de 2026 &nbsp;·&nbsp; Versión de la aplicación 1.0 &nbsp;·&nbsp;
+      <code>cl.coparental.alimentos</code>
+    </p>
+  </div>
+</header>
+
+<div class="wrap">
+
+<p class="lead">
+  CoParental guarda <strong>toda tu información dentro de tu teléfono</strong>. No tenemos servidores,
+  no tenemos cuentas de usuario y no recibimos copia de nada de lo que registras: ni los nombres de tus
+  hijos, ni los montos, ni las fotografías de tus boletas. Si desinstalas la aplicación, esa información
+  desaparece contigo, y nosotros nunca la tuvimos.
+</p>
+<p>
+  Esta política explica en detalle qué se guarda, dónde, y cuáles son las dos únicas ocasiones en que
+  la aplicación se conecta a internet.
+</p>
+
+<h2>1. Quién es responsable</h2>
+<div class="scroll">
+<table>
+  <tr><th>Responsable</th><td>Oscar Larrea</td></tr>
+  <tr><th>Contacto para privacidad</th><td><a href="mailto:o.larrear@gmail.com">o.larrear@gmail.com</a></td></tr>
+  <tr><th>Aplicación</th><td>CoParental — <code>cl.coparental.alimentos</code></td></tr>
+  <tr><th>Jurisdicción</th><td>República de Chile</td></tr>
+</table>
+</div>
+<p>
+  <strong>Una precisión honesta sobre nuestro rol:</strong> como la aplicación no transmite tus datos a
+  ningún servidor nuestro, no ejercemos control efectivo sobre la información que registras. En los
+  hechos, <strong>el único responsable del tratamiento de esos datos eres tú</strong>, en tu propio
+  dispositivo. Publicamos esta política porque Google Play lo exige y porque queremos que sepas
+  exactamente cómo funciona la aplicación, no porque estemos administrando tu información en algún lugar.
+</p>
+
+<h2>2. Para qué sirve la aplicación</h2>
+<p>
+  CoParental existe para <strong>respaldar gastos extraordinarios de niños, niñas y adolescentes</strong>
+  con evidencia fotográfica —boletas, comprobantes, recetas— de modo que puedas acreditarlos ante
+  tribunales de familia en el marco de la Ley N° 14.908 sobre abandono de familia y pago de pensiones
+  alimenticias.
+</p>
+<p>
+  <strong>No es</strong> una aplicación de asesoría legal, no calcula sentencias, no se comunica con el
+  Poder Judicial ni con ninguna institución del Estado, y no reemplaza a un abogado.
+</p>
+
+<h2>3. Qué información se guarda en tu dispositivo</h2>
+<p>
+  Todo lo que aparece en esta sección se almacena <strong>exclusivamente en la memoria interna de tu
+  teléfono</strong>, en una base de datos privada de la aplicación a la que otras aplicaciones no tienen
+  acceso.
+</p>
+
+<h3>Sobre los niños, niñas y adolescentes que registras</h3>
+<ul>
+  <li>Nombre</li>
+  <li>Fecha de nacimiento</li>
+  <li>Notas libres que tú escribas</li>
+  <li>Indicación de si presenta alguna enfermedad, y su descripción</li>
+</ul>
+
+<h3>Sobre cada gasto</h3>
+<ul>
+  <li>Título o concepto, monto, fecha y categoría</li>
+  <li>Número de boleta o comprobante</li>
+  <li>Notas libres</li>
+  <li>Si se trata de un gasto extraordinario u ordinario</li>
+  <li>Ruta del archivo de la fotografía asociada</li>
+</ul>
+
+<h3>Fotografías de comprobantes</h3>
+<p>
+  Las imágenes que capturas con la cámara o seleccionas de tu galería <strong>se copian a una carpeta
+  privada de la aplicación</strong> dentro del almacenamiento de tu teléfono. Ten presente que una boleta
+  fotografiada puede contener, además del monto, información como el RUT del comercio, el detalle de los
+  productos, o —en el caso de boletas médicas— el nombre del paciente o el tipo de prestación.
+</p>
+
+<h3>Datos de configuración</h3>
+<ul>
+  <li>El <strong>resumen criptográfico de tu PIN</strong> (nunca el PIN mismo — ver sección 7)</li>
+  <li>Los últimos valores de UF y UTM consultados</li>
+  <li>Preferencias de la aplicación y conteo de informes generados en el mes</li>
+</ul>
+
+<h2>4. Lo que la aplicación NO hace</h2>
+<p>Enumeramos esto explícitamente porque es la característica central del producto:</p>
+<ul class="nolist">
+  <li>❌ <strong>No crea cuentas de usuario.</strong> No pedimos correo, teléfono, RUT ni contraseña.</li>
+  <li>❌ <strong>No usa inicio de sesión</strong> con Google, Facebook, Instagram ni ningún otro servicio.</li>
+  <li>❌ <strong>No sube tus datos a la nube.</strong> No existe un servidor de CoParental.</li>
+  <li>❌ <strong>No hace copias de seguridad automáticas.</strong> El respaldo de Android está desactivado, de modo que tu información <strong>no</strong> viaja a Google Drive.</li>
+  <li>❌ <strong>No incluye publicidad</strong> ni redes publicitarias.</li>
+  <li>❌ <strong>No incluye herramientas de analítica</strong> (Firebase Analytics, Crashlytics ni equivalentes).</li>
+  <li>❌ <strong>No rastrea tu ubicación.</strong> No solicita permisos de ubicación.</li>
+  <li>❌ <strong>No lee tus contactos, mensajes, llamadas ni tu galería completa.</strong></li>
+  <li>❌ <strong>No vende ni comparte tu información con terceros.</strong> No hay nada que vender: no la tenemos.</li>
+</ul>
+
+<h2>5. Las dos conexiones a internet que sí existen</h2>
+<p>
+  La aplicación declara el permiso de internet. Lo usa para exactamente dos cosas, y en ninguna de ellas
+  viaja información sobre ti, tus hijos o tus gastos.
+</p>
+
+<h3>5.1 Consulta de indicadores económicos</h3>
+<p>
+  Al abrir el panel principal, la aplicación consulta <code>mindicador.cl</code> para mostrarte los valores
+  actualizados de la <strong>UF y la UTM</strong>, que sirven de referencia en materia de pensiones
+  alimenticias.
+</p>
+<ul>
+  <li>Es una consulta de solo lectura: la aplicación <strong>pide</strong> información, no <strong>envía</strong> ninguna.</li>
+  <li>No se transmite tu identidad, ni datos de tus hijos, ni montos, ni fotografías.</li>
+  <li>Como en cualquier conexión a internet, el operador de ese sitio puede registrar tu <strong>dirección IP</strong> y la hora de la consulta. Eso es inherente al funcionamiento de la red, no es una recolección que nosotros hagamos, y no nos llega a nosotros.</li>
+  <li>Si tu teléfono está sin conexión, la aplicación funciona igual y usa los últimos valores guardados.</li>
+  <li>Es un servicio de terceros con su propia política de privacidad, ajena a la nuestra.</li>
+</ul>
+
+<h3>5.2 Reconocimiento de texto (Google ML Kit)</h3>
+<div class="note">
+  <p>
+    <strong>El reconocimiento ocurre íntegramente dentro de tu teléfono.</strong> La fotografía de tu
+    boleta <strong>no se envía a Google</strong> ni a ningún otro servidor.
+  </p>
+</div>
+<p>
+  Cuando fotografías una boleta, la aplicación intenta leer automáticamente el monto y el RUT del emisor
+  mediante Google ML Kit. Lo único que puede descargarse desde internet es el <strong>modelo de
+  reconocimiento</strong> en sí, una sola vez, y lo gestionan los Servicios de Google Play, no nosotros.
+  Google Play Services se rige por la
+  <a href="https://policies.google.com/privacy" rel="noopener">Política de Privacidad de Google</a>.
+</p>
+
+<h3>5.3 Todo el tráfico va cifrado</h3>
+<p>
+  La aplicación <strong>bloquea por configuración cualquier conexión sin cifrar</strong> (HTTP en texto
+  plano). Solo se permiten conexiones HTTPS validadas contra los certificados del sistema.
+</p>
+
+<h2>6. Permisos que solicita la aplicación</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>Permiso</th><th>Para qué se usa</th><th>¿Obligatorio?</th></tr></thead>
+  <tbody>
+    <tr>
+      <td><strong>Cámara</strong></td>
+      <td>Fotografiar boletas y comprobantes</td>
+      <td>No. Puedes rechazarlo y seleccionar imágenes existentes, o registrar los gastos manualmente.</td>
+    </tr>
+    <tr>
+      <td><strong>Internet</strong></td>
+      <td>Únicamente los dos usos de la sección 5</td>
+      <td>La aplicación funciona sin conexión; solo dejarás de ver la UF y la UTM actualizadas.</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<p>
+  La aplicación <strong>no</strong> solicita permisos de ubicación, contactos, micrófono, teléfono, SMS
+  ni acceso al almacenamiento compartido.
+</p>
+
+<h2>7. Cómo se protege la información</h2>
+<ul>
+  <li><strong>Bloqueo por PIN de 6 dígitos</strong> que tú defines.</li>
+  <li><strong>El PIN nunca se guarda.</strong> Se almacena solo un resumen criptográfico calculado con PBKDF2-HMAC-SHA256 y 120.000 iteraciones, <strong>vinculado al Android Keystore</strong> de tu equipo. En términos simples: aunque alguien extrajera ese archivo de tu teléfono y lo llevara a otro computador, no podría deducir tu PIN.</li>
+  <li><strong>Cifrado de datos en reposo</strong> con AES-256-GCM, usando una clave que reside en el almacén seguro del propio dispositivo.</li>
+  <li><strong>Protección contra capturas de pantalla</strong> y ocultamiento del contenido en el conmutador de aplicaciones.</li>
+  <li><strong>Aviso de dispositivo comprometido:</strong> si detectamos indicios de <em>root</em>, te lo advertimos.</li>
+  <li><strong>Código ofuscado</strong> en las versiones publicadas.</li>
+</ul>
+<div class="caution">
+  <p>
+    <strong>Lo que estas medidas no cubren, dicho con franqueza:</strong> si otra persona conoce tu PIN y
+    tiene tu teléfono en la mano, tendrá acceso a la información. Y si tu dispositivo tiene <em>root</em>,
+    las garantías del sistema operativo dejan de sostenerse. Ninguna medida técnica sustituye el cuidado
+    físico de tu equipo.
+  </p>
+</div>
+
+<h2>8. Información de niños, niñas y adolescentes</h2>
+<p>
+  Esta aplicación <strong>está dirigida exclusivamente a personas adultas</strong> —madres, padres,
+  cuidadores y quienes los asesoren— y no debe ser usada por menores de 18 años.
+</p>
+<p>
+  Sin embargo, por su naturaleza, la aplicación registra información <strong>sobre</strong> niños, niñas y
+  adolescentes: su nombre, su fecha de nacimiento y eventualmente antecedentes de salud. Sobre esto:
+</p>
+<ul>
+  <li>Esa información <strong>la ingresas tú</strong>, en tu carácter de madre, padre o cuidador con responsabilidad parental, y <strong>permanece en tu teléfono</strong>.</li>
+  <li>Nosotros no la recibimos, no la almacenamos y no podemos consultarla.</li>
+  <li>Te recomendamos registrar <strong>solo lo estrictamente necesario</strong> para justificar el gasto. Si el propósito es acreditar una consulta médica, en general basta con la fecha, el monto y el prestador; rara vez es necesario detallar un diagnóstico.</li>
+</ul>
+
+<h2>9. Información de salud</h2>
+<p>
+  El campo de enfermedad y su descripción constituyen <strong>datos sensibles</strong> conforme a la
+  legislación chilena. Se les aplican las mismas medidas de la sección 7, se guardan cifrados y
+  <strong>nunca salen de tu dispositivo</strong>. Su registro es completamente opcional: la aplicación
+  funciona sin que completes ese campo.
+</p>
+
+<h2>10. Los informes en PDF que tú generas</h2>
+<p>
+  La aplicación te permite exportar un informe en PDF con tus gastos y las fotografías de respaldo,
+  pensado para presentarlo ante tribunales.
+</p>
+<p>
+  <strong>Ese archivo se genera en tu teléfono y queda bajo tu control.</strong> Desde el momento en que lo
+  compartes —por correo, WhatsApp, un sistema de tramitación judicial o cualquier otro medio— su resguardo
+  depende del canal que elijas y de quien lo reciba. Nosotros no intervenimos en ese envío, no conservamos
+  copia y no tenemos forma de recuperarlo o borrarlo.
+</p>
+<p>
+  Como ese documento contiene información sensible de menores de edad, te sugerimos compartirlo únicamente
+  con quien tenga un motivo legítimo para recibirlo: tu abogado, el tribunal, tu contraparte cuando
+  corresponda.
+</p>
+
+<h2>11. Cuánto tiempo se conserva la información</h2>
+<p>
+  La información permanece en tu teléfono <strong>mientras tú decidas</strong>. No hay vencimientos ni
+  eliminaciones automáticas. Puedes borrarla en cualquier momento:
+</p>
+<ul>
+  <li><strong>Un gasto o un hijo en particular:</strong> desde la propia aplicación.</li>
+  <li><strong>Absolutamente todo:</strong> desinstalando la aplicación, o desde <em>Ajustes › Aplicaciones › CoParental › Almacenamiento › Borrar datos</em>.</li>
+</ul>
+<p>
+  Una vez eliminada, la información <strong>no es recuperable por nosotros ni por nadie</strong>, porque
+  nunca existió una copia fuera de tu equipo.
+</p>
+
+<h2>12. Tus derechos</h2>
+<p>
+  La legislación chilena sobre protección de datos personales —la Ley N° 19.628 y la <strong>Ley N°
+  21.719</strong>, cuya entrada en vigencia está prevista para diciembre de 2026— reconoce los derechos de
+  <strong>acceso, rectificación, supresión, oposición, portabilidad y bloqueo</strong>.
+</p>
+<p>
+  En el caso de CoParental, esos derechos <strong>los ejerces directamente y sin intermediarios</strong>,
+  porque los datos están en tu poder:
+</p>
+<div class="scroll">
+<table>
+  <thead><tr><th>Derecho</th><th>Cómo lo ejerces</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Acceso</strong></td><td>Abriendo la aplicación: todo está a la vista</td></tr>
+    <tr><td><strong>Rectificación</strong></td><td>Con el botón de editar en cada gasto o cada hijo</td></tr>
+    <tr><td><strong>Supresión</strong></td><td>Eliminando el registro, o borrando los datos de la aplicación</td></tr>
+    <tr><td><strong>Portabilidad</strong></td><td>Exportando el informe en PDF</td></tr>
+    <tr><td><strong>Oposición y bloqueo</strong></td><td>Desinstalando la aplicación</td></tr>
+  </tbody>
+</table>
+</div>
+<p>
+  <strong>No necesitas pedirnos autorización ni esperar plazos de respuesta:</strong> no somos un
+  intermediario al que haya que solicitarle nada. Si aun así tienes dudas, escríbenos a
+  <a href="mailto:o.larrear@gmail.com">o.larrear@gmail.com</a> y responderemos dentro de los plazos que
+  fija la ley. También te asiste el derecho de reclamar ante la autoridad de protección de datos
+  personales cuando esta se encuentre en funciones.
+</p>
+
+<h2>13. Base de licitud del tratamiento</h2>
+<p>En la medida en que exista tratamiento de datos, este se funda en:</p>
+<ul>
+  <li><strong>Tu consentimiento libre, informado y específico</strong>, que se te solicita de manera expresa la primera vez que abres la aplicación y creas tu PIN, con referencia explícita a la Ley N° 21.719.</li>
+  <li><strong>El ejercicio legítimo de la responsabilidad parental</strong> respecto de la información de tus hijos.</li>
+  <li><strong>El interés legítimo de constituir prueba</strong> en procedimientos de familia, conforme a la Ley N° 14.908.</li>
+</ul>
+<p>
+  Puedes revocar tu consentimiento en cualquier momento eliminando los datos o desinstalando la aplicación.
+</p>
+
+<h2>14. Transferencias internacionales</h2>
+<p>
+  <strong>No se realiza ninguna.</strong> La información no sale de tu dispositivo, de modo que no hay
+  transferencia de datos personales a otro país.
+</p>
+
+<h2>15. Compras dentro de la aplicación</h2>
+<p>
+  Si en el futuro se habilitan funciones de pago, se procesarán mediante <strong>Google Play
+  Billing</strong>. En ese caso, tus datos de pago los administra Google conforme a sus propias políticas:
+  <strong>CoParental no recibe, no ve ni almacena números de tarjeta ni datos bancarios</strong>. Esta
+  política se actualizará antes de que cualquier función de pago entre en operación.
+</p>
+
+<h2>16. Cambios a esta política</h2>
+<p>
+  Si modificamos esta política, publicaremos la nueva versión en esta misma dirección con su fecha
+  actualizada. Cuando el cambio sea significativo —por ejemplo, si alguna vez se incorporara un componente
+  que transmita información— lo informaremos dentro de la aplicación <strong>antes</strong> de que entre en
+  vigencia, y te pediremos consentimiento nuevamente cuando la ley lo exija.
+</p>
+
+<h2>17. Contacto</h2>
+<p>
+  <strong>Oscar Larrea</strong> — <a href="mailto:o.larrear@gmail.com">o.larrear@gmail.com</a><br>
+  Para consultas sobre privacidad, ejercicio de derechos o reporte de vulnerabilidades de seguridad.
+</p>
+
+<footer>
+  <p>
+    CoParental es una herramienta de registro y respaldo documental. No constituye asesoría legal.
+    Para la conducción de tu causa, consulta a un abogado o a la Corporación de Asistencia Judicial.
+  </p>
+</footer>
+
+</div>
+</body>
+</html>
